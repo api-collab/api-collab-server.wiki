@@ -12,4 +12,3 @@ In the product road map we have the following features:
 * Edit APIs using API Editor
 * Become API specification agnostic (support rendering specifications other than OAS)
 * Comments/Discussion section for a API.version
-*  
